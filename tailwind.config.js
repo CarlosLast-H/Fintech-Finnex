@@ -1,6 +1,6 @@
 // Configuração do Tailwind: arquivos analisados, cores e fonte do projeto
 module.exports = {
-  // Arquivo(s) que o Tailwind analisa para gerar só as classes usadas
+  // Arquivo que o Tailwind analisa para gerar só as classes usadas
   content: ["./index.html"],
   theme: {
     extend: {
@@ -16,7 +16,6 @@ module.exports = {
         entrada: "#16A34A",
         saida: "#EF4444",
       },
-      // Fonte principal (Inter) com alternativas caso não carregue
       fontFamily: { sans: ["Inter", "Segoe UI", "Roboto", "Arial", "sans-serif"] },
     },
   },
