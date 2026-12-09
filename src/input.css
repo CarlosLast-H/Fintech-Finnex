@@ -1,0 +1,43 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap");
+
+/* Camadas do Tailwind: estilos base, componentes e classes utilitárias */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+
+  /*Menu Superior*/
+  .menu-link { @apply shrink-0 rounded-full px-4 py-2 text-sm font-medium text-neutral-600 hover:bg-neutral-100 hover:text-black; }
+
+  /* Link da pagina atual(esta com o funco branco) */
+  .menu-link.ativo { @apply bg-black text-white hover:bg-black hover:text-white; }
+
+  /* Ícones em SVG: tamanho fixo, ta sem preenchimento e com traço arredondado */
+  .icone { @apply h-4 w-4 shrink-0; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+  /* Caixa branca com borda fina, usada nos blocos de conteúdo */
+  .painel { @apply rounded-3xl border border-neutral-200 bg-white p-6; }
+
+  /* Indicando bem pequeno as receitas, despesas, investimentos e poupança */
+  .indicador { @apply rounded-2xl border border-neutral-200 bg-white p-4; }
+
+  /* Valor em destaque dentro do indicador (R$ 7.850,00) */
+  .indicador .valor { @apply mt-3 text-xl font-medium text-neutral-900; }
+
+  /* Nome do indicador (Receitas) */
+  .indicador .rotulo { @apply text-sm text-neutral-500; }
+
+  /* Círculo colorido onde fica o ícone*/
+  .bolinha { @apply flex h-9 w-9 items-center justify-center rounded-full text-neutral-900; }
+
+  /* Etiqueta de status da transação (seria o: Concluído ou Pendente) */
+  .etiqueta { @apply inline-block rounded-full px-3 py-1 text-xs font-medium text-neutral-900; }
+
+  /* Tabela de transações: cabeçalho discreto e linhas separadas por borda */
+  .tabela th { @apply pb-3 text-left text-xs font-medium text-neutral-500; }
+  .tabela td { @apply border-t border-neutral-100 py-3 pr-4 text-sm; }
+
+  /* Botão de ação rápida em formato de pílula (a cor vem das classes bg-... no HTML) */
+  .acao { @apply flex items-center justify-center gap-2 rounded-full px-5 py-3 text-sm font-medium text-neutral-900 hover:brightness-95; }
+}
