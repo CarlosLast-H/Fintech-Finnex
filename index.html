@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finnex | Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-neutral-50 font-sans text-neutral-900 antialiased">
+
+  <!-- Menu superior -->
+  <header class="border-b border-neutral-200 bg-white">
+    <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-4 py-3 sm:px-8">
+      <a href="#" class="flex items-center gap-2 text-lg font-semibold">
+        <span class="h-8 w-8 rounded-lg bg-finnex"></span>Finnex
+      </a>
+      <nav class="order-last -mx-1 flex w-full gap-1 overflow-x-auto sm:order-none sm:mx-0 sm:w-auto" aria-label="Menu principal">
+        <a href="#" class="menu-link ativo" aria-current="page">Dashboard</a>
+        <a href="#" class="menu-link">Transações</a>
+        <a href="#" class="menu-link">Perfil</a>
+      </nav>
+      <a href="#" class="flex items-center gap-2 text-sm font-medium text-neutral-600 hover:text-black"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg>Sair</a>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-6xl px-4 py-8 sm:px-8">
+    <div class="mb-6">
+      <h1 class="text-3xl font-light sm:text-4xl">Boa noite, Carlos!</h1>
+      <p class="text-sm text-neutral-500">Suas finanças em dezembro de 2026</p>
+    </div>
+
+    <!-- Saldo + gráfico e indicadores -->
+    <section class="mb-6 grid grid-cols-1 gap-4 lg:grid-cols-5" aria-label="Resumo financeiro">
+      <article class="rounded-3xl bg-black p-6 text-white sm:p-8 lg:col-span-3">
+        <p class="text-sm text-white/60">Saldo atual</p>
+        <p class="mt-1 text-4xl font-light sm:text-5xl">R$ 12.580,45</p>
+        <p class="mt-2 text-sm text-finnex">+R$ 5.465,10 em dezembro</p>
+
+        <div class="mt-8" role="img" aria-label="Gráfico de receitas e despesas de julho a dezembro de 2026">
+          <div class="flex items-end gap-2">
+            <div class="flex flex-1 flex-col items-center gap-2">
+              <div class="flex h-32 w-full items-end justify-center gap-1"><span class="w-3 rounded-t-md bg-finnex sm:w-4" style="height:70%"></span><span class="w-3 rounded-t-md bg-pessego sm:w-4" style="height:45%"></span></div>
+              <span class="text-xs text-white/60">Jul</span>
+            </div>
+            <div class="flex flex-1 flex-col items-center gap-2">
+              <div class="flex h-32 w-full items-end justify-center gap-1"><span class="w-3 rounded-t-md bg-finnex sm:w-4" style="height:65%"></span><span class="w-3 rounded-t-md bg-pessego sm:w-4" style="height:40%"></span></div>
+              <span class="text-xs text-white/60">Ago</span>
+            </div>
+            <div class="flex flex-1 flex-col items-center gap-2">
+              <div class="flex h-32 w-full items-end justify-center gap-1"><span class="w-3 rounded-t-md bg-finnex sm:w-4" style="height:80%"></span><span class="w-3 rounded-t-md bg-pessego sm:w-4" style="height:50%"></span></div>
+              <span class="text-xs text-white/60">Set</span>
+            </div>
+            <div class="flex flex-1 flex-col items-center gap-2">
+              <div class="flex h-32 w-full items-end justify-center gap-1"><span class="w-3 rounded-t-md bg-finnex sm:w-4" style="height:72%"></span><span class="w-3 rounded-t-md bg-pessego sm:w-4" style="height:38%"></span></div>
+              <span class="text-xs text-white/60">Out</span>
+            </div>
+            <div class="flex flex-1 flex-col items-center gap-2">
+              <div class="flex h-32 w-full items-end justify-center gap-1"><span class="w-3 rounded-t-md bg-finnex sm:w-4" style="height:85%"></span><span class="w-3 rounded-t-md bg-pessego sm:w-4" style="height:42%"></span></div>
+              <span class="text-xs text-white/60">Nov</span>
+            </div>
+            <div class="flex flex-1 flex-col items-center gap-2">
+              <div class="flex h-32 w-full items-end justify-center gap-1"><span class="w-3 rounded-t-md bg-finnex sm:w-4" style="height:100%"></span><span class="w-3 rounded-t-md bg-pessego sm:w-4" style="height:30%"></span></div>
+              <span class="text-xs text-white/60">Dez</span>
+            </div>
+          </div>
+          <div class="mt-4 flex gap-4 text-xs text-white/70">
+            <span class="flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-finnex"></span>Receitas</span>
+            <span class="flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-pessego"></span>Despesas</span>
+            <span class="ml-auto">Jul a Dez de 2026</span>
+          </div>
+        </div>
+      </article>
+
+      <div class="grid grid-cols-2 gap-4 lg:col-span-2">
+          <article class="indicador"><span class="bolinha bg-lima"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 7 13.5 15.5 8.5 10.5 2 17"/><path d="M16 7h6v6"/></svg></span><p class="valor">R$ 7.850,00</p><p class="rotulo">Receitas</p></article>
+          <article class="indicador"><span class="bolinha bg-pessego"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 17 13.5 8.5 8.5 13.5 2 7"/><path d="M16 17h6v-6"/></svg></span><p class="valor">R$ 2.384,90</p><p class="rotulo">Despesas</p></article>
+          <article class="indicador"><span class="bolinha bg-lavanda"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 7 13.5 15.5 8.5 10.5 2 17"/><path d="M16 7h6v6"/></svg></span><p class="valor">R$ 15.000,00</p><p class="rotulo">Investimentos</p></article>
+          <article class="indicador"><span class="bolinha bg-creme"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span><p class="valor">R$ 5.000,00</p><p class="rotulo">Poupança</p></article>
+        <article class="col-span-2 flex items-center gap-3 rounded-2xl bg-rosa p-4">
+          <span class="bolinha bg-white"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+          <p class="text-sm"><span class="font-medium">3 transações pendentes</span><br><span class="text-neutral-700">Confirme para atualizar o saldo</span></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Transações e ações rápidas -->
+    <div class="grid grid-cols-1 gap-4 lg:grid-cols-3">
+      <section class="painel lg:col-span-2">
+        <div class="mb-4 flex items-center justify-between">
+          <h2 class="font-medium">Transações recentes</h2>
+          <a href="#" class="text-sm text-neutral-500 hover:text-black">Ver todas</a>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="tabela w-full min-w-[520px]">
+            <thead><tr><th>Descrição</th><th>Categoria</th><th>Data</th><th>Status</th><th class="text-right">Valor</th></tr></thead>
+            <tbody>
+              <tr><td class="font-medium">Salário</td><td class="text-neutral-500">Salário</td><td class="text-neutral-500">01/12/2026</td><td><span class="etiqueta bg-menta">Concluído</span></td><td class="text-right font-medium text-entrada">+R$ 5.500,00</td></tr>
+              <tr><td class="font-medium">Aluguel</td><td class="text-neutral-500">Moradia</td><td class="text-neutral-500">05/12/2026</td><td><span class="etiqueta bg-menta">Concluído</span></td><td class="text-right font-medium text-saida">-R$ 1.200,00</td></tr>
+              <tr><td class="font-medium">Supermercado</td><td class="text-neutral-500">Alimentação</td><td class="text-neutral-500">08/12/2026</td><td><span class="etiqueta bg-menta">Concluído</span></td><td class="text-right font-medium text-saida">-R$ 450,00</td></tr>
+              <tr><td class="font-medium">Internet</td><td class="text-neutral-500">Utilidades</td><td class="text-neutral-500">09/12/2026</td><td><span class="etiqueta bg-creme">Pendente</span></td><td class="text-right font-medium text-saida">-R$ 99,90</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="painel">
+        <h2 class="mb-4 font-medium">Ações rápidas</h2>
+        <div class="space-y-3">
+          <a href="#" class="acao bg-finnex"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8M12 8v8"/></svg>Nova receita</a>
+          <a href="#" class="acao bg-pessego"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg>Nova despesa</a>
+          <a href="#" class="acao border border-neutral-300 bg-white"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3 4 7l4 4M4 7h16M16 21l4-4-4-4M20 17H4"/></svg>Transferência</a>
+        </div>
+      </section>
+    </div>
+
+    <footer class="mt-10 text-center text-xs text-neutral-400">Finnex · Controle Financeiro · 2026</footer>
+  </main>
+</body>
+</html>
