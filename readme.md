@@ -1,6 +1,6 @@
 # Finnex — Projeto Fintech (FIAP ADS)
 
-Tela de Dashboard do Finnex (dezembro de 2026): saldo, gráfico de receitas e despesas, indicadores, transações recentes e ações rápidas.
+Tela de Dashboard do Finnex: saldo, gráfico de receitas e despesas, indicadores, transações recentes e ações rápidas.
 
 ## Como abrir
 Basta abrir o arquivo `index.html` no navegador. O CSS do Tailwind já está compilado em `css/style.css`, então não é preciso instalar nada.
